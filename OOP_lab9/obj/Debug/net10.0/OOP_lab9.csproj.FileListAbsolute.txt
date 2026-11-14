@@ -1,0 +1,15 @@
+C:\Users\ninil\source\repos\OOP_lab9\bin\Debug\net10.0\OOP_lab9.exe
+C:\Users\ninil\source\repos\OOP_lab9\bin\Debug\net10.0\OOP_lab9.deps.json
+C:\Users\ninil\source\repos\OOP_lab9\bin\Debug\net10.0\OOP_lab9.runtimeconfig.json
+C:\Users\ninil\source\repos\OOP_lab9\bin\Debug\net10.0\OOP_lab9.dll
+C:\Users\ninil\source\repos\OOP_lab9\bin\Debug\net10.0\OOP_lab9.pdb
+C:\Users\ninil\source\repos\OOP_lab9\obj\Debug\net10.0\OOP_lab9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ninil\source\repos\OOP_lab9\obj\Debug\net10.0\OOP_lab9.AssemblyInfoInputs.cache
+C:\Users\ninil\source\repos\OOP_lab9\obj\Debug\net10.0\OOP_lab9.AssemblyInfo.cs
+C:\Users\ninil\source\repos\OOP_lab9\obj\Debug\net10.0\OOP_lab9.csproj.CoreCompileInputs.cache
+C:\Users\ninil\source\repos\OOP_lab9\obj\Debug\net10.0\OOP_lab9.dll
+C:\Users\ninil\source\repos\OOP_lab9\obj\Debug\net10.0\refint\OOP_lab9.dll
+C:\Users\ninil\source\repos\OOP_lab9\obj\Debug\net10.0\OOP_lab9.pdb
+C:\Users\ninil\source\repos\OOP_lab9\obj\Debug\net10.0\OOP_lab9.genruntimeconfig.cache
+C:\Users\ninil\source\repos\OOP_lab9\obj\Debug\net10.0\ref\OOP_lab9.dll
+C:\Users\ninil\source\repos\OOP_lab9\obj\Debug\net10.0\OOP_lab9.csproj.Up2Date
