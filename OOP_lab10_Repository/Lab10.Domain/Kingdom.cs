@@ -7,6 +7,7 @@ namespace Lab10.Domain
     public class Kingdom : Monarchy
     {
         private int coronationYear;
+        public Monarchy BaseMonarchy => new Monarchy(Name, Continent, Population, Area, MonarchName, MonarchyType);
 
         public int CoronationYear
         {

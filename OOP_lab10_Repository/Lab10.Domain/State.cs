@@ -100,11 +100,13 @@ namespace Lab10.Domain
 
         public int CompareTo(object obj)
         {
-            if (obj is not State other)
-                throw new ArgumentException("Объект не является State", nameof(obj));
-
+            if (obj is not State other) throw new ArgumentException("Объект не является State", nameof(obj));
+            int nameCmp = string.Compare(Name, other.Name, StringComparison.Ordinal);
+            if (nameCmp != 0) return nameCmp;
             return Population.CompareTo(other.Population);
         }
+
+
 
         public abstract object Clone();
     }
